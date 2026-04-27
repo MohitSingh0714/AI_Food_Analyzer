@@ -1,0 +1,19 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>AI Food Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>AI Food Analyzer</h1>
+      <p>Upload an image of your food (try pizza, burger, or salad for demo)</p>
+      <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept="image/*" required>
+        <button type="submit">Analyze</button>
+      </form>
+    </div>
+  </body>
+</html>

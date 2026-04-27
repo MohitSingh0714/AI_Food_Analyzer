@@ -1,0 +1,26 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Result - AI Food Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Prediction Result</h1>
+      <h2>Detected: {{ food }}</h2>
+      {% if nutrition %}
+      <table>
+        <tr><th>Calories (kcal)</th><td>{{ nutrition['Calories_kcal'] }}</td></tr>
+        <tr><th>Protein (g)</th><td>{{ nutrition['Protein_g'] }}</td></tr>
+        <tr><th>Fat (g)</th><td>{{ nutrition['Fat_g'] }}</td></tr>
+        <tr><th>Carbs (g)</th><td>{{ nutrition['Carbs_g'] }}</td></tr>
+      </table>
+      {% else %}
+      <p>Nutrition info not available.</p>
+      {% endif %}
+      <a href="/">Analyze another image</a>
+    </div>
+  </body>
+</html>
